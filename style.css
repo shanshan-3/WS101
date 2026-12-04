@@ -114,6 +114,83 @@ h1 em {
   font-weight: 600;
 }
 
+.project-card {
+  max-width: 510px;
+  margin-top: clamp(28px, 4.5vh, 52px);
+  padding: 2px 20px;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--black);
+  background: #fbfbf8;
+}
+
+.project-heading {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+}
+
+.project-heading span {
+  color: var(--gray);
+}
+
+.project-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: clamp(16px, 2.4vh, 24px) 0;
+}
+
+.project-info span {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--gray);
+  font-size: 0.52rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.project-title {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: clamp(0.88rem, 1.2vw, 1.08rem);
+  font-weight: 600;
+}
+
+.btn-link {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border: 1px solid var(--black);
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.btn-link:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background: var(--black);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: #2b2b2b;
+  transform: translateY(-1px);
+}
+
 .visual {
   display: grid;
   grid-template-columns: minmax(200px, 1.2fr) minmax(155px, 0.8fr);
@@ -129,7 +206,6 @@ h1 em {
   min-height: 310px;
   overflow: hidden;
   background: #deded9;
-  filter: grayscale(100%);
 }
 
 .portrait-frame img {
@@ -269,6 +345,29 @@ footer {
     line-height: 1.5;
   }
 
+  .project-card {
+    margin-top: 20px;
+    padding: 0 14px;
+  }
+
+  .project-heading {
+    padding: 9px 0;
+  }
+
+  .project-body {
+    gap: 12px;
+    padding: 12px 0;
+  }
+
+  .project-title {
+    font-size: 0.8rem;
+  }
+
+  .btn-link {
+    padding: 7px 12px;
+    font-size: 0.66rem;
+  }
+
   .visual {
     display: block;
     height: min(57vh, 480px);
@@ -308,6 +407,12 @@ footer {
     max-width: 260px;
   }
 
+  .project-body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
   .portrait-frame {
     height: 48%;
   }
@@ -338,6 +443,18 @@ footer {
   .summary {
     margin: 14px 0;
     line-height: 1.4;
+  }
+
+  .project-card {
+    margin-top: 16px;
+  }
+
+  .project-heading {
+    padding: 8px 0;
+  }
+
+  .project-body {
+    padding: 11px 0;
   }
 
   .visual {
